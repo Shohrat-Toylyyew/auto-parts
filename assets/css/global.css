@@ -1,0 +1,46 @@
+    *{
+        font-family: Wix Madefor Display;
+        box-sizing: border-box;
+        
+
+    }
+
+    body {
+        padding: 0;
+        margin: 0;
+        color: rgba(20, 21, 41, 1);
+        &::-webkit-scrollbar{
+            overflow: hidden;
+        }
+        
+    }
+
+    .zayawka{
+        border-radius: 10px;
+        background-color: rgba(243, 62, 62, 1);
+        color: white;
+        padding: 13px 25px;
+    }
+
+    .gray-box{
+        background-color: rgba(247, 247, 252, 1);
+    }
+
+    .primary-color{
+        background-color: rgb(20,21,41);
+    
+    }
+    
+    .secondary-color{
+        background-color: rgb(63,63,97);
+    
+    }
+
+    .scroll-area::-webkit-scrollbar {
+        width: 6px;
+      }
+      
+      .scroll-area::-webkit-scrollbar-thumb {
+        background-color: rgba(255, 255, 255, 0.3);
+        border-radius: 8px;
+      }
